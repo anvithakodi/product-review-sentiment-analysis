@@ -1,1 +1,6 @@
-Model comparison (held-out test set)\nNaive Bayes: 0.4000\nLogistic Regression: 0.5000\nBest model on this split: Logistic Regression\n
+Model comparison
+Training dataset: data/amazon_train.csv
+Test dataset: data/amazon_test.csv
+Naive Bayes: 0.8910
+Logistic Regression: 0.8960
+Best model on this test set: Logistic Regression
