@@ -1,0 +1,3 @@
+Model,Accuracy
+Naive Bayes,0.4
+Logistic Regression,0.5
